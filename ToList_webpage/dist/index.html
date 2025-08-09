@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <title>ToList</title>
+</head>
+
+<body>
+    <nav class="flex bg-slate-700 p-4 justify-between items-center">
+        
+        <a href="#" id="brand" class="flex gap-2 items-center">
+            <img src="../assets/asset 0.png" alt="logo" class="object-cover max-w-12 max-h-12">
+            <span class="text-lg font-medium font-display text-white">ToDesktop</span>
+        </a>
+        <div id="nav-menu" class="hidden text-white lg:flex gap-12">
+            <a href="" class="font-medium hover:text-blue-600">Pricing</a>
+            <a href="" class="font-medium hover:text-blue-600">Docs</a>
+            <a href="" class="font-medium hover:text-blue-600">Changelog</a>
+            <a href="" class="font-medium hover:text-blue-600">Blogs</a>
+            <a href="" class="font-medium hover:text-blue-600">Login</a>
+        </div>
+        <button
+            class="hidden lg:flex gap-2 items-center border border-gray-300 px-1 py-2 mx-2 rounded-xl hover:border-gray-900">
+            <img src="../assets/asset 1.svg" alt="" class="img-white">
+            <span class="text-white">Electron Developers</span>
+            <i class="fa-solid fa-arrow-right text-gray-100"></i>
+        </button>
+        <button class="p-2 lg:hidden" onclick="handleMenue()">
+            <i class="fa-solid fa-bars text-gray-100"></i>
+        </button>
+
+        <div id="nav-dialog" class="hidden fixed z-10 lg:hidden bg-white inset-0 p-3">
+            <div id="nav-bar" class="flex justify-between">
+                <a href="#" id="brand" class="flex gap-2 items-center">
+                    <img src="../assets/asset 0.png" alt="logo" class="object-cover max-w-12 max-h-12">
+                    <span class="text-lg font-medium font-display">ToDesktop</span>
+                </a>
+                <button class="p-2 lg:hidden" onclick="handleMenue()">
+                    <i class="fa-solid fa-xmark text-gray-600"></i>
+                </button>
+            </div>
+            <div class="mt-5">
+                <a href="#" class="font-medium m-3 p-3  hover:bg-gray-400  block rounded-lg">Pricing</a>
+                <a href="#" class="font-medium m-3 p-3  hover:bg-gray-400  block rounded-lg">Docs</a>
+                <a href="#" class="font-medium m-3 p-3  hover:bg-gray-400  block rounded-lg">ChangeLog</a>
+                <a href="#" class="font-medium m-3 p-3  hover:bg-gray-400  block rounded-lg">Blogs</a>
+                <a href="#" class="font-medium m-3 p-3  hover:bg-gray-400  block rounded-lg">Login</a>
+            </div>
+            <div class="h-[2px] bg-gray-300"></div>
+            <button class="flex w-full mt-6 gap-2 items-center px-2 py-2 mx-1 rounded-xl hover:bg-gray-400">
+                <img src="../assets/asset 1.svg" alt="" class="img-white">
+                <span class="">Electron Developers</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+    </nav>
+</body>
+<script src="script.js"></script>
+
+</html>
